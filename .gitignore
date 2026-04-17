@@ -1,0 +1,17 @@
+SESSION_STATE.md
+DEBUG_LOG.jsonl
+*.transcript.jsonl
+.env
+.env.*
+*.key
+*.pem
+*.log
+*.tmp
+*.cache
+node_modules/
+__pycache__/
+*.py[cod]*
+venv/
+.vscode/
+.idea/
+.DS_Store

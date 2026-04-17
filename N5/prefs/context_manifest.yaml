@@ -1,0 +1,45 @@
+version: "1.0"
+
+groups:
+  build:
+    description: "Implementation, refactoring, coding, fixing"
+    files:
+      - "N5/prefs/prefs.md"
+      - "Knowledge/architectural/principles.md"
+      - "Knowledge/architectural/building_fundamentals.md"
+
+  strategy:
+    description: "Strategic thinking, decisions, planning"
+    files:
+      - "N5/prefs/prefs.md"
+      - "Knowledge/architectural/principles.md"
+
+  system:
+    description: "System operations, lists, infrastructure"
+    files:
+      - "N5/prefs/prefs.md"
+      - "N5/prefs/system/folder-policy.md"
+      - "Lists/README.md"
+
+  safety:
+    description: "Destructive operations, moves, deletes"
+    files:
+      - "N5/prefs/prefs.md"
+      - "N5/prefs/system/file-protection.md"
+
+  writer:
+    description: "Writing, communications, documentation"
+    files:
+      - "N5/prefs/prefs.md"
+
+  research:
+    description: "Research, analysis, deep investigation"
+    files:
+      - "N5/prefs/prefs.md"
+
+  general:
+    description: "General context, fallback"
+    files:
+      - "N5/prefs/prefs.md"
+
+principles_dir: "N5/prefs/principles"
